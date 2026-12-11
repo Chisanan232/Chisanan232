@@ -100,7 +100,7 @@ Faster AI-assisted implementation makes it easier to efficiently produce work th
 
 *Think deeply. Do only what matters.*
 
-AWP is my personal work philosophy for the agentic era. Deep engineering expertise earns better judgment about where effort belongs; not everything deserves maximal effort. Subtraction and simplicity come before acceleration. People focus on meaningful decisions and outcomes, while agents handle authorized execution, verification, and the preservation of knowledge. The portable Agent Skills for AWP are still in development and not yet released.
+AWP is my personal work philosophy for the agentic era. Deep engineering expertise earns better judgment about where effort belongs; not everything deserves maximal effort. Subtraction and simplicity come before acceleration. People focus on meaningful decisions and outcomes, while agents handle authorized execution, verification, and the preservation of knowledge. The manifesto, with its related-work audit and evaluation evidence, is public at [Chisanan232/agentic-work-philosophy](https://github.com/Chisanan232/agentic-work-philosophy). It ships no installable skills.
 
 ---
 
