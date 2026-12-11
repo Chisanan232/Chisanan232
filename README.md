@@ -96,6 +96,12 @@ Faster AI-assisted implementation makes it easier to efficiently produce work th
 
 **Negative results stay visible.** An evaluation superseded because its confound inflated the numbers is published with the corrected, less favorable results.
 
+### Agentic Work Philosophy (AWP)
+
+*Think deeply. Do only what matters.*
+
+AWP is my personal work philosophy for the agentic era. Deep engineering expertise earns better judgment about where effort belongs; not everything deserves maximal effort. Subtraction and simplicity come before acceleration. People focus on meaningful decisions and outcomes, while agents handle authorized execution, verification, and the preservation of knowledge. The portable Agent Skills for AWP are still in development and not yet released.
+
 ---
 
 ## What I'm currently working through
